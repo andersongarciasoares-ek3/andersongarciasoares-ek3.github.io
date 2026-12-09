@@ -619,3 +619,55 @@ h1 {
   }
 
 }
+
+/* ========================================
+   AJUSTES COMPLEMENTARES
+======================================== */
+
+/* Padronização da altura dos cards de competências */
+
+#competencias .cards {
+  align-items: stretch;
+}
+
+#competencias .card-tecnologias {
+  margin-bottom: 0;
+}
+
+/* Ajuste da navegação em tablets */
+
+@media (max-width: 1050px) {
+
+  html {
+    scroll-padding-top: 140px;
+  }
+
+}
+
+/* Ajuste da navegação em celulares */
+
+@media (max-width: 700px) {
+
+  html {
+    scroll-padding-top: 16px;
+  }
+
+  .cabecalho {
+    position: static;
+  }
+
+  .menu a {
+    padding: 5px 0;
+  }
+
+}
+
+/* Complemento de acessibilidade */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .botao:hover {
+    transform: none;
+  }
+
+}
